@@ -4,11 +4,6 @@
   Computational Biology &nbsp;·&nbsp; Microbiome &nbsp;·&nbsp; Biomedical Data Science
 </p>
 
-<p align="center">
-  M.S. in Computational Medicine, Ewha Womans University<br>
-  B.S. in Microbiology
-</p>
-
 ---
 
 ## About
