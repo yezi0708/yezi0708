@@ -102,4 +102,4 @@ with a lightweight web prototype for demonstration.
 
 ## Contact
 
-**Email** · your-email@example.com &nbsp;|&nbsp; **LinkedIn** · your-linkedin-url &nbsp;|&nbsp; **CV** · available on request
+**Email** · 242omg@ewha.ac.kr &nbsp;|&nbsp; **LinkedIn** · www.linkedin.com/in/yezi-‎lee-5a8745358 &nbsp;|&nbsp; 
