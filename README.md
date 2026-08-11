@@ -102,4 +102,4 @@ with a lightweight web prototype for demonstration.
 
 ## Contact
 
-**Email** · 242omg@ewha.ac.kr &nbsp;|&nbsp; **LinkedIn** · www.linkedin.com/in/yezi-‎lee-5a8745358 &nbsp;|&nbsp; 
+**Email** · 242omg@ewha.ac.kr &nbsp;|&nbsp; **LinkedIn** · www.linkedin.com/in/yezi-‎lee-5a8745358 
