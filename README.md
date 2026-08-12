@@ -90,13 +90,7 @@ with a lightweight web prototype for demonstration.
 | **Experimental** | Bacterial culture, biofilm and adhesion assays, murine infection model, ELISA, Western blot |
 | **Environment** | Linux, Git, Conda, Streamlit |
 
----
 
-## Currently Working On
-
-- Shotgun metagenomic functional analysis for journal submission
-- Integration of multi-year 16S cohorts into a unified ASV table
-- Computer-aided drug design applied to microbiome-derived targets
 
 ---
 
