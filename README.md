@@ -32,7 +32,7 @@ functional profiling, confounder-adjusted differential abundance
 
 ## Selected Work
 
-### Pediatric Urinary Tract Infection Microbiome
+### [1] Pediatric Urinary Tract Infection Microbiome
 *Master's thesis · hospital-based paediatric cohort · manuscript in preparation*
 
 Characterised gut and urinary microbiome alterations in paediatric UTI, with explicit
@@ -48,8 +48,8 @@ pre- and post-antibiotic sample types.
 
 ---
 
-### Blood Transcriptomic Markers Linking Cardiovascular Disease and Stroke
-*National student-led R&D project (KIRD, 2026) · Project Lead*
+### [2] Blood Transcriptomic Markers Linking Cardiovascular Disease and Stroke
+*National student-led R&D project (KIRD, 2026)*
 
 Study design and analysis lead for a project selecting peripheral-blood biomarkers that
 predict ischaemic stroke in patients with coronary artery disease, followed by functional
@@ -64,7 +64,7 @@ validation in an endothelial cell model.
 
 ---
 
-### Keystroke-Dynamics Screening for Parkinson's Disease
+### [3] Keystroke-Dynamics Screening for Parkinson's Disease
 *Team project · digital biomarker prototype*
 
 Proof-of-concept screening model built on typing behaviour rather than clinical assessment,
